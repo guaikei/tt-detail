@@ -6,6 +6,11 @@ name: tt-detail
 description: "TikTok内容详情数据只读技能：关键词搜视频、博主作品、视频评论，输出 JSON，不登录不发布。触发词：TikTok、tiktok、抖音国际版、TikTok搜索、TikTok评论、TikTok博主。用户要查 TikTok 视频、评论、爆款选题、竞品监控、KOL 筛选或评论舆情时使用；抖音、小红书、快手、B站、微博、公众号不要用本技能。"
 license: MIT
 version: 1.1.4
+display_name: "TikTok内容详情数据｜搜索·视频明细·详情字段·互动数据"
+display_name_en: "TikTok Detail"
+description_zh: "TikTok内容详情公开数据（只读）：关键词搜视频（相关度/最多点赞排序、时间窗与时长筛选），返回 desc 描述文本、aweme_id、create_time 发布时间、tags 话题标签、作者与点赞/评论/播放等互动数等逐条视频明细字段；另支持按主页链接或用户名批量拉取博主公开作品、按视频链接或作品 ID 拉取视频评论，输出结构化 JSON。无需登录、不写操作；按量 Token 单次最多 10000 条，包月搜索/作品 ≤30、评论 ≤40，超限返回 PLAN_LIMIT。"
+description_en: "Read-only TikTok public content-detail data: keyword video search with relevance and top-like sorting, time-window and duration filters, returning desc caption, aweme_id, create_time, tags, author and like/comment/play engagement counters as per-video detail fields in structured JSON; plus bulk retrieval of a creator's public posts by profile URL or username and video comments by post URL or ID. No login, no posting; up to 10,000 rows per metered call, monthly caps 30 searches/posts and 40 comments (PLAN_LIMIT)."
+author: "新郑市怪奇信息技术工作室"
 metadata:
   openclaw:
     primaryEnv: GUAIKEI_API_TOKEN
